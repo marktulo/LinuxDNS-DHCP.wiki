@@ -9,3 +9,11 @@ Verkon nimipalvelua ylläpidetään tietokoneella, jossa sijaitsee ensisijainen 
 Vyöhykkeen luomisen jälkeen voidaan lisätä  IPv4-osoitetietueita (A record) valitsemalla vyöhyke ja painamalla `Add Record to Selected`.
 
 <img width="1530" height="280" alt="image" src="https://github.com/user-attachments/assets/32221f18-d552-4de5-b688-2dca23394c41" />
+
+Osoitetietueista annettavat tiedot:
+
+<img width="1577" height="421" alt="image" src="https://github.com/user-attachments/assets/00098bbd-f6e8-4e94-b2e3-3c252d98ee7c" />
+
+Jos tarvitaan käänteishakutiedot, syötetään samat arvot ja valitaan tietuetyypiksi `Reverse Address`.
+
+> :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
