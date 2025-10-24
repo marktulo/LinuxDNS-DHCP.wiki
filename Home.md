@@ -53,4 +53,4 @@ Varsinainen asennus tehdään komennolla
 ```shell
 sudo apt-get install --install-recommends webmin usermin
 ```
-Asennuksen onnistuminen testataan selaimella url-osoitteessa https://192.168.231.111:10000. Webmin-palvelimella on sen itse myöntämä varmenne (certificate), minkä aitoutta selain ei pysty varmentamaan. Tästä syystä on erikseen sallittava sivustoon siirtyminen.
+Asennuksen onnistuminen testataan selaimella url-osoitteessa `https://192.168.231.111:10000`. Webmin-palvelimella on sen itse myöntämä varmenne (certificate), minkä aitoutta selain ei pysty varmentamaan. Tästä syystä on erikseen sallittava sivustoon siirtyminen.
