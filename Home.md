@@ -48,4 +48,8 @@ curl -o webmin-setup-repo.sh https://raw.githubusercontent.com/webmin/webmin/mas
 sudo sh webmin-setup-repo.sh
 ```
 
-# 
+Varsinainen asennus tehdään komennolla
+
+```shell
+sudo apt-get install --install-recommends webmin usermin
+```
