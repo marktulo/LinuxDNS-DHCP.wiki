@@ -3,8 +3,8 @@ VMWare-virtuaalikoneeseen on
 
 | Asetus | Arvo |
 |---|---|
-konenimi | `virtualcampus`
-verkkoalue | `starasoft.intra`
+konenimi | `debian`
+verkkoalue | `net2.intra`
 root-käyttäjän salasana | `Q2werty7`
 ensimmäinen käyttäjä | User
 ensimmäisen käyttäjän tunnus | `user`
