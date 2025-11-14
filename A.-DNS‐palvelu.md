@@ -14,7 +14,7 @@ Osoitetietueesta annettavat tiedot:
 
 <img alt="image" src="https://github.com/user-attachments/assets/00098bbd-f6e8-4e94-b2e3-3c252d98ee7c" />
 
-Jos tarvitaan käänteishakutiedot on luotava käänteihakuvyöhyke (reverse lookup zone).
+Jos tarvitaan käänteishakutiedot on luotava käänteishakuvyöhyke (reverse lookup zone).
 
 > :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
 
