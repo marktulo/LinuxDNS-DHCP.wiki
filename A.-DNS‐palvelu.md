@@ -71,7 +71,7 @@ Kun luodaan Windows-pohjainen verkko, ensimmäisenä rakennetaan hakemistopalvel
 
 ## Tietueen lisääminen käsin.
 
-Osoitetietueet voi lisätä käsin valitsemalla vyöhykekansion ja valitsemalla hiiren 2-painikkeen valikosta New Host (A or AAAA). Jos halutaan luoda käänteishakutietueita, on ensin luotava niitä varten käänteishakuvyöhyke.
+Osoitetietueet voi lisätä käsin valitsemalla vyöhykekansion ja valitsemalla hiiren 2-painikkeen valikosta `New Host (A or AAAA)`. Jos halutaan luoda käänteishakutietueita, on ensin luotava niitä varten käänteishakuvyöhyke.
 
 <img alt="image" src="https://github.com/user-attachments/assets/db252a0f-0894-40b5-aaca-94808c1470e0" />
 
