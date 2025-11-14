@@ -16,6 +16,10 @@ Osoitetietueesta annettavat tiedot:
 
 Jos tarvitaan käänteishakutiedot on luotava käänteishakuvyöhyke (reverse lookup zone).
 
+<img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/5e035cb3-cc4f-4370-9a12-bd8f4548d173" />
+
+Vyöhykkeen luomisen jälkeen siihen voidaan alkaa syöttää tietoja. Käytännössä käänteihakuja tarvitaan postipalvelimien yhteydessä. Postia vastaanottava palvelin haluaa selvittää IP-osoitteen perusteella, minkä niminen palvelin sähköpostia lähettää. Tarkoitus on vaikeuttaa roskapostittamista.
+
 > :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
 
 Palvelimen toiminnan voi tarkistaa oikean koneen (VMWare Host) kautta Windows:n `nslookup`-komennolla
