@@ -20,6 +20,8 @@ Jos tarvitaan käänteishakutiedot on luotava käänteishakuvyöhyke (reverse lo
 
 Vyöhykkeen luomisen jälkeen siihen voidaan alkaa syöttää tietoja. Käytännössä käänteihakuja tarvitaan postipalvelimien yhteydessä. Postia vastaanottava palvelin haluaa selvittää IP-osoitteen perusteella, minkä niminen palvelin sähköpostia lähettää. Tarkoitus on vaikeuttaa roskapostittamista.
 
+<img alt="image" src="https://github.com/user-attachments/assets/d6e28286-77f7-46bf-b863-d1495983fb6a" />
+
 > :warning: Kun tiedot on syötetty, palvelimen tietokanta pitää päivittää päivityspainikkeella ikkunan oikeasta yläkulmasta.
 
 Palvelimen toiminnan voi tarkistaa oikean koneen (VMWare Host) kautta Windows:n `nslookup`-komennolla
