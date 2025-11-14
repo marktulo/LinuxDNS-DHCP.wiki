@@ -57,13 +57,13 @@ $ttl 3600
 ```
 ## Muita verkkoja koskevien kyselyiden välittäminen
 
-DNS-palvelin vastaa vain siitä verkosta, jonka Master-palvelimena se toimii. Muita verkkoja koskevat kyselyt ohjataan eteenpäin. Tämä tehdään määrittelemälle Forwarder-palvelimia. Rasekon labraverkoista kyselyt ohjataan edelleen Rasekon sisäisille DNS-palvelimille, jotka löytyvät osoitteista 10.66.0.2 ja 10.66.0.3. Lisäksi voidaan käyttää oman operaattorin tai esim. Googlen nimipalvelimia, kuten osoitteesta 8.8.8.8 löytyvää DNS-palvelinta. Asetukset tehdään Forwarding And Transfers-painikkeella. Se avaa seuraavan ikkunan:
+DNS-palvelin vastaa vain siitä verkosta, jonka Master-palvelimena se toimii. Muita verkkoja koskevat kyselyt ohjataan eteenpäin. Tämä tehdään määrittelemälle **Forwarder**-palvelimia. Rasekon labraverkoista kyselyt ohjataan edelleen Rasekon sisäisille DNS-palvelimille, jotka löytyvät osoitteista `10.66.0.2` ja `10.66.0.3`. Lisäksi voidaan käyttää oman operaattorin tai esim. Googlen nimipalvelimia, kuten osoitteesta `8.8.8.8` löytyvää DNS-palvelinta. Asetukset tehdään `Forwarding And Transfers`-painikkeella. Se avaa seuraavan ikkunan:
 
 <img alt="image" src="https://github.com/user-attachments/assets/802400d6-8aac-4d47-b223-5652db44e466" />
 
 # Windows Server DNS
 
-Kun luodaan Windows-pohjainen verkko, ensimmäisenä rakennetaan hakemistopalvelu Active Directory (AD). Hakemistopalvelin-roolin yhteydessä asennetaan myös DNS-palvelin. Ensimmäinen AD-palvelin toimii ns. Global Catalog Server (GC)-hakemistona ja sen asennuksen yhteydessä luodaan ns. hakemistopuiden metsä (forest). Seuraavat AD-palvelimet lisätään tähän metsään. Kun Widows-toimialueeseen tehdään konetilejä, laitteiden tiedot tulevat DNS-palveluun automaattisesti. Ei-Windows-koneille tehdään yleensä DNS-tietueet käsin.
+Kun luodaan Windows-pohjainen verkko, ensimmäisenä rakennetaan hakemistopalvelu **Active Directory (AD)**. Hakemistopalvelin-roolin yhteydessä asennetaan myös DNS-palvelin. Ensimmäinen AD-palvelin toimii ns. **Global Catalog Server (GC)**-hakemistona ja sen asennuksen yhteydessä luodaan ns. hakemistopuiden metsä (forest). Seuraavat AD-palvelimet lisätään tähän metsään. Kun Widows-toimialueeseen tehdään konetilejä, laitteiden tiedot tulevat DNS-palveluun automaattisesti. Ei-Windows-koneille tehdään yleensä DNS-tietueet käsin.
 
 <img alt="image" src="https://github.com/user-attachments/assets/3b4b9408-3eb0-4529-91f3-6ebf072919dd" />
 
