@@ -10,7 +10,7 @@ Vyöhykkeen luomisen jälkeen voidaan lisätä  IPv4-osoitetietueita (A record) 
 
 <img alt="image" src="https://github.com/user-attachments/assets/32221f18-d552-4de5-b688-2dca23394c41" />
 
-Osoitetietueista annettavat tiedot:
+Osoitetietueesta annettavat tiedot:
 
 <img alt="image" src="https://github.com/user-attachments/assets/00098bbd-f6e8-4e94-b2e3-3c252d98ee7c" />
 
